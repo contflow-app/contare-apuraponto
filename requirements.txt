@@ -1,0 +1,30 @@
+# Framework principal
+streamlit==1.39.0
+
+# Manipulação de dados
+pandas==2.2.3
+numpy==1.26.4
+openpyxl==3.1.5
+xlrd==2.0.1
+
+# OCR e leitura de PDFs / imagens
+pytesseract==0.3.13
+pdf2image==1.17.0
+Pillow==10.3.0
+PyMuPDF==1.24.5
+pdfplumber==0.11.0
+
+# Upload e tratamento de múltiplos arquivos
+tqdm==4.66.5
+
+# Geração de relatórios e exportação
+xlsxwriter==3.2.0
+fpdf2==2.7.8
+reportlab==4.2.2
+
+# Utilidades adicionais
+python-dateutil==2.9.0
+chardet==5.2.0
+
+# Segurança e compatibilidade
+charset-normalizer==3.3.2
